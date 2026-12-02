@@ -162,7 +162,6 @@
             box-shadow: 0 20px 60px rgba(76, 175, 80, 0.15);
         }
 
-        /* ছবির সাইজ ছোট করার জন্য max-width যোগ করা হয়েছে */
         .main-image-wrapper img {
             width: 100%;
             max-width: 800px; 
@@ -278,6 +277,46 @@
             font-weight: 600;
         }
 
+        /* ================= VIDEO SECTION STYLES ================= */
+        .video-section {
+            margin: 60px 0;
+            text-align: center;
+        }
+        
+        .video-container {
+            background: rgba(20, 20, 20, 0.6);
+            border: 2px solid rgba(76, 175, 80, 0.3);
+            border-radius: 20px;
+            padding: 15px;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 15px 50px rgba(76, 175, 80, 0.15);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .video-container:hover {
+            border-color: rgba(76, 175, 80, 0.6);
+            box-shadow: 0 20px 60px rgba(76, 175, 80, 0.25);
+            transform: translateY(-5px);
+        }
+
+        .video-container video {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            outline: none;
+        }
+
+        .video-caption {
+            color: #888;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
         .tech-stack {
             background: linear-gradient(135deg, rgba(76, 175, 80, 0.08), rgba(0, 188, 212, 0.05));
             border: 1px solid rgba(76, 175, 80, 0.2);
@@ -344,6 +383,7 @@
             .section { padding: 0 20px 60px; }
             .section-heading { font-size: 1.25rem; }
             .main-image-wrapper { padding: 12px; }
+            .video-container { padding: 10px; }
         }
     </style>
 </head>
@@ -381,11 +421,23 @@
         <!-- 3D CONCEPT DESIGN -->
         <h2 class="section-heading"><span>00</span> 3D Concept Design</h2>
         <div class="main-image-wrapper">
-            <!-- Replace with your new 3D image -->
             <img src="image/prototype_3d.jpg" alt="QuailEdge 3D Conceptual Prototype">
         </div>
 
-        <h2 class="section-heading"><span>01</span> Physical Architecture & Enclosure</h2>
+        <!-- ================= NEW VIDEO SECTION ================= -->
+        <h2 class="section-heading"><span>01</span> Project Demonstration</h2>
+        <div class="video-section">
+            <div class="video-container">
+                <video controls>
+                    <source src="image/project working demostratin.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <p class="video-caption">Live demonstration of the QuailEdge hardware prototype in action.</p>
+        </div>
+        <!-- ===================================================== -->
+
+        <h2 class="section-heading"><span>02</span> Physical Architecture & Enclosure</h2>
         <div class="view-grid">
 
             <div class="view-card">
@@ -434,7 +486,7 @@
 
         </div>
 
-        <h2 class="section-heading"><span>02</span> Multi-Tier System Architecture</h2>
+        <h2 class="section-heading"><span>03</span> Multi-Tier System Architecture</h2>
         <div class="view-grid">
 
             <div class="view-card">
@@ -472,7 +524,7 @@
 
         </div>
 
-        <h2 class="section-heading"><span>03</span> Core Functionality Workflow</h2>
+        <h2 class="section-heading"><span>04</span> Core Functionality Workflow</h2>
         <div class="view-grid">
 
             <div class="view-card">
